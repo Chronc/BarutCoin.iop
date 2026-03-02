@@ -1,0 +1,1 @@
+# BarutCoin.iop
